@@ -6,9 +6,12 @@
 
 .container {
     max-width: 1220px;
-    margin: 20px auto;
-    padding: 0 20px;
+    width: 100%;
+    margin: 0 auto;
+    padding-inline: 20px;
 }
+
+
 
 header {
     display: flex;
@@ -16,16 +19,18 @@ header {
     align-items: center;
 }
 
+
 .header a {
     text-decoration: none;
     color: black;
     font-size: 30px;
-    font-weight: bold;
+    padding-block: 30px;
 }
 
 .menubar {
     cursor: pointer;
 }
+
 
 .menubar svg {
     width: 30px;
